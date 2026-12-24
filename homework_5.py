@@ -1,7 +1,7 @@
 #1
-a = int(input ("შეიყვანეთ რიცხვი: "))
+a = int(input ("შეიყვანეთ რიცხვი:"))
 fac = 1
-for i in range(5, 0, -1):
+for i in range(a, 0, -1):
     fac = fac * i 
 print(f"{a}-ის ფაქტორიალი არის: {fac}")
 
